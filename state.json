@@ -1,6 +1,6 @@
 {
   "last_tweet_id": null,
-  "last_run": "2026-12-15T05:43:54.526003+00:00",
+  "last_run": "2026-12-15T07:21:08.262516+00:00",
   "pending_drafts": [],
   "processed_ids": [],
   "last_status": "x_fetch_error: 429 Client Error: Too Many Requests for url: https://syndication.twitter.com/srv/timeline-profile/screen-name/Has7n_Kw"
